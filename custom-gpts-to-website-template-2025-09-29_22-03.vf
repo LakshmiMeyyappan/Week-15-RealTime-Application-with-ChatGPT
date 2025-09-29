@@ -1,0 +1,3300 @@
+{
+  "version": {
+    "_version": 13.03,
+    "autoSaveFromRestore": false,
+    "canvasTemplates": [
+      {
+        "id": "sg9zy34i0",
+        "name": "Basic Conversation Path",
+        "color": "#5b9fd7",
+        "nodeIDs": [
+          "643872d482cf9d2273b905df",
+          "643872d482cf9d2273b905e1",
+          "643872d482cf9d2273b905e3"
+        ]
+      },
+      {
+        "id": "5bgq3341p",
+        "name": "Save Information",
+        "color": "#000000",
+        "nodeIDs": [
+          "6438784f82cf9d2273b90dd4",
+          "6438784f82cf9d2273b90dd6",
+          "6438784f82cf9d2273b90dd8",
+          "6438784f82cf9d2273b90dda"
+        ]
+      },
+      {
+        "id": "byav33785",
+        "name": "API Call Example",
+        "color": null,
+        "nodeIDs": [
+          "645d718f83103cca7a3cecc1",
+          "645d718f83103cca7a3cecc3",
+          "645d718f83103cca7a3cecc5",
+          "645d718f83103cca7a3cecc7"
+        ]
+      }
+    ],
+    "components": [],
+    "creatorID": 1801913,
+    "manualSave": false,
+    "name": "Initial Version",
+    "platformData": {
+      "slots": [],
+      "intents": [
+        {
+          "key": "VF.YES",
+          "name": "VF.YES",
+          "slots": [],
+          "inputs": [],
+          "noteID": null
+        },
+        {
+          "key": "VF.NO",
+          "name": "VF.NO",
+          "slots": [],
+          "inputs": [],
+          "noteID": null
+        },
+        {
+          "key": "None",
+          "name": "None",
+          "slots": [],
+          "inputs": [],
+          "noteID": null
+        }
+      ],
+      "settings": {
+        "restart": true,
+        "repeat": 100,
+        "locales": [
+          "en-US"
+        ]
+      },
+      "publishing": {
+        "avatar": "https://cm4-production-assets.s3.amazonaws.com/1701510497770-favicon-96x96.png",
+        "color": "#955BCF",
+        "description": "I can help with info on our company ",
+        "feedback": false,
+        "image": "https://cm4-production-assets.s3.amazonaws.com/1701510477863-android-512-app-logo-1.png",
+        "persistence": "localStorage",
+        "position": "right",
+        "spacing": {
+          "side": 24,
+          "bottom": 24
+        },
+        "title": "Hope AI",
+        "watermark": false,
+        "launcher": ""
+      },
+      "platform": "webchat"
+    },
+    "prototype": {
+      "type": "chat",
+      "data": {
+        "name": "custom-gpts-to-website-template",
+        "locales": [
+          "en-US"
+        ]
+      },
+      "model": {
+        "intents": [],
+        "slots": []
+      },
+      "context": {
+        "stack": [
+          {
+            "diagramID": "64dbb6696a8fab0013dba194",
+            "storage": {},
+            "variables": {}
+          }
+        ],
+        "variables": {}
+      },
+      "surveyorContext": {
+        "nonDraftResponsesMap": {},
+        "responseMessagesByDiscriminatorIDMap": {},
+        "responseDiscriminatorsByResponseIDMap": {},
+        "agentMcpIntegrationToolsByAgentIDMap": {},
+        "functionDefinitions": {},
+        "referencedResponseIDs": [
+          "68d8fd16b64b1a00076ba4a1",
+          "68d8fd16b64b1a00076ba4a4",
+          "68d8fd16b64b1a00076ba4a7",
+          "68d8fd16b64b1a00076ba4aa",
+          "68d8fd16b64b1a00076ba4ad",
+          "68d8fd16b64b1a00076ba4b0",
+          "68d8fd16b64b1a00076ba4b3",
+          "68d8fd16b64b1a00076ba4b6",
+          "68d8fd16b64b1a00076ba4b9",
+          "68d8fd16b64b1a00076ba4bc",
+          "68d8fd16b64b1a00076ba4c1",
+          "68d8fd16b64b1a00076ba4c4",
+          "68d8fd16b64b1a00076ba4c7",
+          "68d8fd16b64b1a00076ba4ca"
+        ],
+        "referencedAgentsIDs": [],
+        "referencedAPIToolIDs": [],
+        "referencedIntegrationToolIDs": [],
+        "slotsMap": {},
+        "platform": "webchat",
+        "products": {},
+        "extraSlots": [],
+        "interfaces": [],
+        "permissions": [],
+        "projectType": "chat",
+        "extraIntents": [],
+        "usedEventsSet": [],
+        "usedIntentsSet": [],
+        "goToIntentsSet": [],
+        "entitiesMap": {},
+        "variableMap": {},
+        "intentsMap": {},
+        "requiredEntitiesMap": {},
+        "eventsMap": {},
+        "cmsVariables": {
+          "sessions": {
+            "isSystem": true,
+            "description": "The number of times a particular user has opened the app.",
+            "defaultValue": null
+          },
+          "user_id": {
+            "isSystem": true,
+            "description": "The user's unique ID.",
+            "defaultValue": null
+          },
+          "timestamp": {
+            "isSystem": true,
+            "description": "UNIX timestamp (number of seconds since January 1st, 1970 at UTC).",
+            "defaultValue": null
+          },
+          "platform": {
+            "isSystem": true,
+            "description": "The platform your agent is running on (e.g. \"voiceflow\").",
+            "defaultValue": null
+          },
+          "locale": {
+            "isSystem": true,
+            "description": "The locale of the user (eg. en-US, en-CA, it-IT, fr-FR, ...).",
+            "defaultValue": null
+          },
+          "threadID": {
+            "isArray": false,
+            "isSystem": false,
+            "datatype": "any",
+            "description": null,
+            "defaultValue": null
+          },
+          "intent_confidence": {
+            "isSystem": true,
+            "description": "The confidence interval (measured as a value from 0 to 100) for the most recently matched intent.",
+            "defaultValue": null
+          },
+          "last_response": {
+            "isSystem": true,
+            "description": "The agent's last response (text/speak) in a string.",
+            "defaultValue": null
+          },
+          "last_event": {
+            "isSystem": true,
+            "description": "The object containing the last event that the user client has triggered.",
+            "defaultValue": null
+          },
+          "last_utterance": {
+            "isSystem": true,
+            "description": "The user's last utterance in a text string.",
+            "defaultValue": null
+          },
+          "vf_memory": {
+            "isSystem": true,
+            "description": "Last 10 user inputs and agent responses in a string (e.g. \"agent: How can i help?\"\nuser: What's the weather today?).",
+            "defaultValue": null
+          }
+        },
+        "cmsEntities": {}
+      },
+      "settings": {},
+      "platform": "webchat"
+    },
+    "settings": {
+      "widget": {
+        "type": "chat",
+        "chat": {
+          "voiceInput": true,
+          "voiceOutput": false,
+          "renderMode": "widget",
+          "headerImage": {
+            "enabled": true,
+            "url": "https://cm4-production-assets.s3.amazonaws.com/1701510477863-android-512-app-logo-1.png"
+          },
+          "agentImage": {
+            "enabled": true,
+            "url": "https://cm4-production-assets.s3.amazonaws.com/1701510497770-favicon-96x96.png"
+          },
+          "banner": {
+            "enabled": true,
+            "title": "Hope AI",
+            "description": "I can help with info on our company ",
+            "imageURL": "https://cm4-production-assets.s3.amazonaws.com/1701510497770-favicon-96x96.png"
+          },
+          "placeholderText": "Message...",
+          "aiDisclaimer": {
+            "enabled": false,
+            "text": "Generated by AI, double-check for accuracy."
+          },
+          "disclaimer": {
+            "enabled": false,
+            "title": "Privacy notice",
+            "description": "Before we can proceed with your conversation, we kindly ask you to review and accept our privacy policy, outlining how we handle and protect your personal information throughout our services.",
+            "primaryButtonText": "Submit",
+            "secondaryButtonText": "Privacy policy",
+            "secondaryButtonURL": ""
+          },
+          "handoffToAgentImageURL": ""
+        },
+        "voice": {
+          "renderMode": "full",
+          "content": {
+            "callToActionText": "How can I help you?",
+            "startButtonText": "Start a call",
+            "listeningText": "Listening...",
+            "talkingText": "Talk to interrupt",
+            "endButtonText": "End"
+          }
+        },
+        "common": {
+          "fontFamily": "UCity Pro",
+          "launcher": {
+            "text": "Test your agent",
+            "type": "both",
+            "imageURL": ""
+          },
+          "poweredBy": false,
+          "footerLink": {
+            "enabled": true
+          },
+          "position": "right",
+          "sideSpacing": "24",
+          "bottomSpacing": "24",
+          "primaryColor": {
+            "color": "#955BCF",
+            "palette": {
+              "50": "#F2EBF9",
+              "100": "#E6D8F3",
+              "200": "#CCB0E8",
+              "300": "#B389DC",
+              "400": "#9961D1",
+              "500": "#803AC5",
+              "600": "#662E9E",
+              "700": "#4D2376",
+              "800": "#33174F",
+              "900": "#1A0C27"
+            }
+          },
+          "persistence": "localStorage"
+        },
+        "security": {
+          "approvedDomains": {
+            "enabled": false,
+            "domains": ""
+          },
+          "disableTranscript": false
+        }
+      },
+      "intentClassification": {
+        "type": "nlu",
+        "params": {
+          "confidence": 0.6
+        }
+      },
+      "voice": {
+        "failureMessage": "We’re sorry, but the call cannot be completed at this time. Please try again later.",
+        "hasCallRecording": true,
+        "tts": {
+          "provider": "elevenlabs",
+          "model": "eleven_turbo_v2_5",
+          "voice": "ZF6FPAbjXT4488VcRRnw",
+          "useCustomVoice": false,
+          "settings": {
+            "speed": 1,
+            "style": 0,
+            "stability": 0.5,
+            "speaker_boost": false,
+            "similarity_boost": 0.75
+          }
+        }
+      }
+    },
+    "topics": [
+      {
+        "type": "DIAGRAM",
+        "sourceID": "64dbb6696a8fab0013dba194"
+      }
+    ],
+    "variables": [
+      "sessions",
+      "user_id",
+      "timestamp",
+      "platform",
+      "locale",
+      "threadID",
+      "intent_confidence",
+      "last_response",
+      "last_event",
+      "last_utterance",
+      "vf_memory"
+    ],
+    "programResources": {
+      "agents": {},
+      "prompts": {},
+      "apiTools": {},
+      "messages": {
+        "68d8fd16b64b1a00076ba4a1": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "Second Option"
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "68d8fd16b64b1a00076ba4a4": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "How can I help you?"
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "68d8fd16b64b1a00076ba4a7": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "First Option"
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "68d8fd16b64b1a00076ba4aa": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "What is your name?"
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "68d8fd16b64b1a00076ba4ad": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "Hello "
+                        },
+                        {
+                          "text": "{name}"
+                        },
+                        {
+                          "text": " !"
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "68d8fd16b64b1a00076ba4b0": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "Twitter is the best 🐦"
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "68d8fd16b64b1a00076ba4b3": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "Error"
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "68d8fd16b64b1a00076ba4b6": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "This flow captures a users question and sends it to the OpenAI API"
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "68d8fd16b64b1a00076ba4b9": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": ""
+                        },
+                        {
+                          "text": "{response}"
+                        },
+                        {
+                          "text": " "
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "68d8fd16b64b1a00076ba4bc": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "Welcome to Electrical shop assistant chatbot"
+                        }
+                      ]
+                    },
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "text": ""
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              },
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "What do you need help with today?"
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              },
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "Hello and welcome to the chatbot for the Electrical shop assistant. How can I assist you today?"
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "68d8fd16b64b1a00076ba4c1": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "How can I help you today?"
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "68d8fd16b64b1a00076ba4c4": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": ""
+                        },
+                        {
+                          "text": "{last_response}"
+                        },
+                        {
+                          "text": " "
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "68d8fd16b64b1a00076ba4c7": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "Failed to create new thread!"
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "68d8fd16b64b1a00076ba4ca": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "Failed to create generate response!"
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        }
+      },
+      "integrationTools": {},
+      "mcpIntegrationTools": {}
+    },
+    "_id": "68d8fd16526e2203edafc92c",
+    "updatedAt": "2025-09-29T08:10:05.335Z",
+    "publishedAt": "2025-09-28T09:17:10.267Z",
+    "domains": [
+      {
+        "id": "cla06iyr900b206pkh8d4ap8n",
+        "name": "Home",
+        "live": true,
+        "topicIDs": [
+          "64dbb6696a8fab0013dba194"
+        ],
+        "rootDiagramID": "64dbb6696a8fab0013dba194",
+        "updatedBy": 1801913,
+        "updatedAt": "2025-09-28T09:17:10.319Z"
+      }
+    ],
+    "projectID": "68d8fd16526e2203edafc92b",
+    "rootDiagramID": "64dbb6696a8fab0013dba194",
+    "templateDiagramID": "64dbb6696a8fab0013dba195"
+  },
+  "diagrams": {
+    "64dbb6696a8fab0013dba195": {
+      "name": "Template Diagram",
+      "type": "TEMPLATE",
+      "zoom": 100,
+      "nodes": {
+        "643872d482cf9d2273b905df": {
+          "type": "block",
+          "data": {
+            "name": "Option 2",
+            "color": "",
+            "steps": [
+              "643872d482cf9d2273b905e5"
+            ]
+          },
+          "nodeID": "643872d482cf9d2273b905df",
+          "coords": [
+            -432.02299332274276,
+            -334.73425308247994
+          ]
+        },
+        "643872d482cf9d2273b905e5": {
+          "type": "message",
+          "data": {
+            "messageID": "68d8fd16b64b1a00076ba4a1",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "643872d482cf9d2273b905e6"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            },
+            "name": "Text"
+          },
+          "nodeID": "643872d482cf9d2273b905e5"
+        },
+        "643872d482cf9d2273b905e1": {
+          "type": "block",
+          "data": {
+            "name": "Start Block",
+            "color": "#5b9fd7",
+            "steps": [
+              "643872d482cf9d2273b905e8",
+              "643872d482cf9d2273b905eb"
+            ]
+          },
+          "nodeID": "643872d482cf9d2273b905e1",
+          "coords": [
+            -845.4801744371416,
+            -539.5792694267975
+          ]
+        },
+        "643872d482cf9d2273b905e8": {
+          "type": "message",
+          "data": {
+            "messageID": "68d8fd16b64b1a00076ba4a4",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": "643872d482cf9d2273b905eb",
+                  "id": "643872d482cf9d2273b905e9"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            },
+            "name": "Text"
+          },
+          "nodeID": "643872d482cf9d2273b905e8"
+        },
+        "643872d482cf9d2273b905eb": {
+          "type": "buttons",
+          "data": {
+            "name": "Buttons",
+            "noMatch": null,
+            "buttons": [
+              {
+                "id": "xr9vd34tj",
+                "name": "Path 1",
+                "actions": []
+              },
+              {
+                "id": "cl9vs34c7",
+                "name": "Path 2",
+                "actions": []
+              }
+            ],
+            "noReply": null,
+            "intentScope": "GLOBAL",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "else": {
+                  "type": "else",
+                  "target": null,
+                  "id": "643872d482cf9d2273b905ec"
+                }
+              },
+              "dynamic": [
+                {
+                  "type": "",
+                  "target": "643872d482cf9d2273b905e3",
+                  "id": "643872d482cf9d2273b905ed",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          -679.4801667002234,
+                          -399.32923837159325
+                        ],
+                        "toTop": false,
+                        "locked": false,
+                        "reversed": false,
+                        "allowedToTop": false
+                      },
+                      {
+                        "point": [
+                          -637.4918741411055,
+                          -399.32923837159325
+                        ],
+                        "toTop": false,
+                        "locked": false,
+                        "reversed": false,
+                        "allowedToTop": false
+                      },
+                      {
+                        "point": [
+                          -637.4918741411055,
+                          -542.9755028741506
+                        ],
+                        "toTop": false,
+                        "locked": false,
+                        "reversed": false,
+                        "allowedToTop": false
+                      },
+                      {
+                        "point": [
+                          -595.5035815819875,
+                          -542.9755028741506
+                        ],
+                        "toTop": false,
+                        "locked": false,
+                        "reversed": false,
+                        "allowedToTop": true
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "",
+                  "target": "643872d482cf9d2273b905df",
+                  "id": "643872d482cf9d2273b905ee",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          -679.4801667002234,
+                          -344.82921901334083
+                        ],
+                        "toTop": false,
+                        "locked": false,
+                        "reversed": false,
+                        "allowedToTop": false
+                      },
+                      {
+                        "point": [
+                          -638.2515780028617,
+                          -344.82921901334083
+                        ],
+                        "toTop": false,
+                        "locked": false,
+                        "reversed": false,
+                        "allowedToTop": false
+                      },
+                      {
+                        "point": [
+                          -638.2515780028617,
+                          -307.73401942975823
+                        ],
+                        "toTop": false,
+                        "locked": false,
+                        "reversed": false,
+                        "allowedToTop": false
+                      },
+                      {
+                        "point": [
+                          -597.0229893055001,
+                          -307.73401942975823
+                        ],
+                        "toTop": false,
+                        "locked": false,
+                        "reversed": false,
+                        "allowedToTop": true
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          "nodeID": "643872d482cf9d2273b905eb"
+        },
+        "643872d482cf9d2273b905e3": {
+          "type": "block",
+          "data": {
+            "name": "Option 1",
+            "color": "",
+            "steps": [
+              "643872d482cf9d2273b905f0"
+            ]
+          },
+          "nodeID": "643872d482cf9d2273b905e3",
+          "coords": [
+            -430.5038187460724,
+            -569.9756266907931
+          ]
+        },
+        "643872d482cf9d2273b905f0": {
+          "type": "message",
+          "data": {
+            "messageID": "68d8fd16b64b1a00076ba4a7",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "643872d482cf9d2273b905f1"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            },
+            "name": "Text"
+          },
+          "nodeID": "643872d482cf9d2273b905f0"
+        },
+        "6438784f82cf9d2273b90dd4": {
+          "type": "block",
+          "data": {
+            "name": "Use Logic to Route",
+            "color": "#dc8879",
+            "steps": [
+              "6438784f82cf9d2273b90ddc"
+            ]
+          },
+          "nodeID": "6438784f82cf9d2273b90dd4",
+          "coords": [
+            -1964.4846386537488,
+            -626.9744457114995
+          ]
+        },
+        "6438784f82cf9d2273b90ddc": {
+          "type": "ifV2",
+          "data": {
+            "name": "If",
+            "expressions": [
+              {
+                "type": null,
+                "name": "If name is elon musk",
+                "value": [
+                  {
+                    "logicInterface": "variable",
+                    "type": "equals",
+                    "value": [
+                      {
+                        "type": "variable",
+                        "value": "name"
+                      },
+                      {
+                        "type": "value",
+                        "value": "elon musk"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "noMatch": {
+              "type": "path",
+              "pathName": "All other names"
+            },
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "else": {
+                  "type": "else",
+                  "target": "6438784f82cf9d2273b90dd8",
+                  "id": "6438784f82cf9d2273b90ddd",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          -1798.484505972181,
+                          -492.72447921623757
+                        ],
+                        "toTop": false,
+                        "locked": false,
+                        "reversed": false,
+                        "allowedToTop": false
+                      },
+                      {
+                        "point": [
+                          -1763.5243607307511,
+                          -492.72447921623757
+                        ],
+                        "toTop": false,
+                        "locked": false,
+                        "reversed": false,
+                        "allowedToTop": false
+                      },
+                      {
+                        "point": [
+                          -1763.5243607307511,
+                          -440.2937029472216
+                        ],
+                        "toTop": false,
+                        "locked": false,
+                        "reversed": false,
+                        "allowedToTop": false
+                      },
+                      {
+                        "point": [
+                          -1728.5642154893217,
+                          -440.2937029472216
+                        ],
+                        "toTop": false,
+                        "locked": false,
+                        "reversed": false,
+                        "allowedToTop": true
+                      }
+                    ]
+                  }
+                }
+              },
+              "dynamic": [
+                {
+                  "type": "",
+                  "target": "6438784f82cf9d2273b90dda",
+                  "id": "6438784f82cf9d2273b90dde",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          -1798.484505972181,
+                          -547.2244999131336
+                        ],
+                        "toTop": false,
+                        "locked": false,
+                        "reversed": false,
+                        "allowedToTop": false
+                      },
+                      {
+                        "point": [
+                          -1764.1493300508728,
+                          -547.2244999131336
+                        ],
+                        "toTop": false,
+                        "locked": false,
+                        "reversed": false,
+                        "allowedToTop": false
+                      },
+                      {
+                        "point": [
+                          -1764.1493300508728,
+                          -599.0438504799286
+                        ],
+                        "toTop": false,
+                        "locked": false,
+                        "reversed": false,
+                        "allowedToTop": false
+                      },
+                      {
+                        "point": [
+                          -1729.814154129565,
+                          -599.0438504799286
+                        ],
+                        "toTop": false,
+                        "locked": false,
+                        "reversed": false,
+                        "allowedToTop": true
+                      }
+                    ],
+                    "event": {
+                      "type": "If name is elon musk"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "nodeID": "6438784f82cf9d2273b90ddc"
+        },
+        "6438784f82cf9d2273b90dd6": {
+          "type": "block",
+          "data": {
+            "name": "Capture Information",
+            "color": "#dc8879",
+            "steps": [
+              "6438784f82cf9d2273b90de0",
+              "6438784f82cf9d2273b90de3"
+            ]
+          },
+          "nodeID": "6438784f82cf9d2273b90dd6",
+          "coords": [
+            -2376.095116200327,
+            -628.3840706346044
+          ]
+        },
+        "6438784f82cf9d2273b90de0": {
+          "type": "message",
+          "data": {
+            "messageID": "68d8fd16b64b1a00076ba4aa",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": "6438784f82cf9d2273b90de3",
+                  "id": "6438784f82cf9d2273b90de1"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            },
+            "name": "Text"
+          },
+          "nodeID": "6438784f82cf9d2273b90de0"
+        },
+        "6438784f82cf9d2273b90de3": {
+          "type": "captureV2",
+          "data": {
+            "name": "Capture",
+            "intentScope": "GLOBAL",
+            "capture": {
+              "type": "query",
+              "variable": "name"
+            },
+            "noReply": null,
+            "noMatch": null,
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "type": "next",
+                  "target": "6438784f82cf9d2273b90dd4",
+                  "id": "6438784f82cf9d2273b90de4",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          -2210.0950799471193,
+                          -488.1341077200336
+                        ],
+                        "toTop": false,
+                        "locked": false,
+                        "reversed": false,
+                        "allowedToTop": false
+                      },
+                      {
+                        "point": [
+                          -2169.789872823509,
+                          -488.1341077200336
+                        ],
+                        "toTop": false,
+                        "locked": false,
+                        "reversed": false,
+                        "allowedToTop": false
+                      },
+                      {
+                        "point": [
+                          -2169.789872823509,
+                          -599.9743336839742
+                        ],
+                        "toTop": false,
+                        "locked": false,
+                        "reversed": false,
+                        "allowedToTop": false
+                      },
+                      {
+                        "point": [
+                          -2129.484665699899,
+                          -599.9743336839742
+                        ],
+                        "toTop": false,
+                        "locked": false,
+                        "reversed": false,
+                        "allowedToTop": true
+                      }
+                    ]
+                  }
+                },
+                "else": {
+                  "type": "else",
+                  "target": null,
+                  "id": "6438784f82cf9d2273b90de5"
+                }
+              },
+              "dynamic": []
+            }
+          },
+          "nodeID": "6438784f82cf9d2273b90de3"
+        },
+        "6438784f82cf9d2273b90dd8": {
+          "type": "block",
+          "data": {
+            "name": "Other names",
+            "color": "#dc8879",
+            "steps": [
+              "6438784f82cf9d2273b90de7"
+            ]
+          },
+          "nodeID": "6438784f82cf9d2273b90dd8",
+          "coords": [
+            -1563.5642881833433,
+            -467.2936955577087
+          ]
+        },
+        "6438784f82cf9d2273b90de7": {
+          "type": "message",
+          "data": {
+            "messageID": "68d8fd16b64b1a00076ba4ad",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "6438784f82cf9d2273b90de8"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            },
+            "name": "Text"
+          },
+          "nodeID": "6438784f82cf9d2273b90de7"
+        },
+        "6438784f82cf9d2273b90dda": {
+          "type": "block",
+          "data": {
+            "name": "Elon Musk",
+            "color": "#dc8879",
+            "steps": [
+              "6438784f82cf9d2273b90dea"
+            ]
+          },
+          "nodeID": "6438784f82cf9d2273b90dda",
+          "coords": [
+            -1564.8142881833433,
+            -626.0436955577089
+          ]
+        },
+        "6438784f82cf9d2273b90dea": {
+          "type": "message",
+          "data": {
+            "messageID": "68d8fd16b64b1a00076ba4b0",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "6438784f82cf9d2273b90deb"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            },
+            "name": "Text"
+          },
+          "nodeID": "6438784f82cf9d2273b90dea"
+        },
+        "645d718f83103cca7a3cecc1": {
+          "type": "block",
+          "data": {
+            "name": "Fail",
+            "color": "#5b9fd7",
+            "steps": [
+              "645d718f83103cca7a3cecc9"
+            ]
+          },
+          "nodeID": "645d718f83103cca7a3cecc1",
+          "coords": [
+            -943.7641060825457,
+            -726.7018427371622
+          ]
+        },
+        "645d718f83103cca7a3cecc9": {
+          "type": "message",
+          "data": {
+            "messageID": "68d8fd16b64b1a00076ba4b3",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "645d718f83103cca7a3cecca"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            },
+            "name": "Text"
+          },
+          "nodeID": "645d718f83103cca7a3cecc9"
+        },
+        "645d718f83103cca7a3cecc3": {
+          "type": "block",
+          "data": {
+            "name": "API Call",
+            "color": "#5b9fd7",
+            "steps": [
+              "645d718f83103cca7a3ceccc"
+            ]
+          },
+          "nodeID": "645d718f83103cca7a3cecc3",
+          "coords": [
+            -1337.282813902139,
+            -902.1537022731807
+          ]
+        },
+        "645d718f83103cca7a3ceccc": {
+          "type": "api",
+          "data": {
+            "name": "",
+            "url": "https://api.openai.com/v1/completions",
+            "body": [
+              {
+                "key": "",
+                "val": ""
+              }
+            ],
+            "params": [],
+            "method": "POST",
+            "headers": [
+              {
+                "key": "Content-Type",
+                "val": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "val": "Bearer <ADD API KEY HERE>"
+              }
+            ],
+            "content": "{\n  \"model\": \"text-davinci-003\",\n  \"prompt\": \"{last_utterance}\",\n  \"max_tokens\": 7,\n  \"temperature\": 0,\n  \"top_p\": 1,\n  \"n\": 1,\n  \"stream\": false,\n  \"logprobs\": null,\n  \"stop\": \"\\n\"\n}",
+            "mappings": [
+              {
+                "path": "response",
+                "var": "response"
+              }
+            ],
+            "bodyType": "rawInput",
+            "selectedAction": "Make a POST Request",
+            "selectedIntegration": "Custom API",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "type": "next",
+                  "target": "645d718f83103cca7a3cecd7",
+                  "id": "645d718f83103cca7a3cecce",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          -1171.2838307947716,
+                          -748.4052156062919
+                        ]
+                      },
+                      {
+                        "point": [
+                          -1141.0638307947715,
+                          -748.4052156062919
+                        ]
+                      },
+                      {
+                        "point": [
+                          -1141.0638307947715,
+                          -821.3652156062917
+                        ]
+                      },
+                      {
+                        "point": [
+                          -1110.8438307947717,
+                          -821.3652156062917
+                        ],
+                        "allowedToTop": false
+                      }
+                    ]
+                  }
+                },
+                "fail": {
+                  "type": "fail",
+                  "target": "645d718f83103cca7a3cecc9",
+                  "id": "645d718f83103cca7a3ceccd",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          -1171.2838307947716,
+                          -693.9052156062919
+                        ]
+                      },
+                      {
+                        "point": [
+                          -1140.5238307947716,
+                          -693.9052156062919
+                        ]
+                      },
+                      {
+                        "point": [
+                          -1140.5238307947716,
+                          -647.2052156062919
+                        ]
+                      },
+                      {
+                        "point": [
+                          -1109.7638307947714,
+                          -647.2052156062919
+                        ],
+                        "allowedToTop": false
+                      }
+                    ]
+                  }
+                }
+              },
+              "dynamic": []
+            }
+          },
+          "nodeID": "645d718f83103cca7a3ceccc"
+        },
+        "645d718f83103cca7a3cecc5": {
+          "type": "block",
+          "data": {
+            "name": "Welcome",
+            "color": "#5b9fd7",
+            "steps": [
+              "645d718f83103cca7a3cecd0",
+              "645d718f83103cca7a3cecd3"
+            ]
+          },
+          "nodeID": "645d718f83103cca7a3cecc5",
+          "coords": [
+            -1722.1832079861151,
+            -907.6478276212674
+          ]
+        },
+        "645d718f83103cca7a3cecd0": {
+          "type": "message",
+          "data": {
+            "messageID": "68d8fd16b64b1a00076ba4b6",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": "645d718f83103cca7a3cecd3",
+                  "id": "645d718f83103cca7a3cecd1"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            },
+            "name": "Text"
+          },
+          "nodeID": "645d718f83103cca7a3cecd0"
+        },
+        "645d718f83103cca7a3cecd3": {
+          "type": "captureV2",
+          "data": {
+            "name": "Capture",
+            "intentScope": "GLOBAL",
+            "capture": {
+              "type": "query",
+              "variable": "last_utterance"
+            },
+            "noReply": null,
+            "noMatch": null,
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "type": "next",
+                  "target": "645d718f83103cca7a3cecc3",
+                  "id": "645d718f83103cca7a3cecd4",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          -1556.1838307947714,
+                          -733.6452156062919
+                        ]
+                      },
+                      {
+                        "point": [
+                          -1529.2338307947716,
+                          -733.6452156062919
+                        ]
+                      },
+                      {
+                        "point": [
+                          -1529.2338307947716,
+                          -875.1552156062919
+                        ]
+                      },
+                      {
+                        "point": [
+                          -1502.2838307947716,
+                          -875.1552156062919
+                        ],
+                        "allowedToTop": true
+                      }
+                    ]
+                  }
+                },
+                "else": {
+                  "type": "else",
+                  "target": null,
+                  "id": "645d718f83103cca7a3cecd5"
+                }
+              },
+              "dynamic": []
+            }
+          },
+          "nodeID": "645d718f83103cca7a3cecd3"
+        },
+        "645d718f83103cca7a3cecc7": {
+          "type": "block",
+          "data": {
+            "name": "Success",
+            "color": "#5b9fd7",
+            "steps": [
+              "645d718f83103cca7a3cecd7"
+            ]
+          },
+          "nodeID": "645d718f83103cca7a3cecc7",
+          "coords": [
+            -944.844860096504,
+            -900.8660415973322
+          ]
+        },
+        "645d718f83103cca7a3cecd7": {
+          "type": "message",
+          "data": {
+            "messageID": "68d8fd16b64b1a00076ba4b9",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "645d718f83103cca7a3cecd8"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            },
+            "name": "Text"
+          },
+          "nodeID": "645d718f83103cca7a3cecd7"
+        }
+      },
+      "offsetX": 0,
+      "offsetY": 0,
+      "modified": 1699702034,
+      "creatorID": 1801913,
+      "variables": [],
+      "menuItems": [],
+      "_id": "68d8fd16526e2203edafc92e",
+      "diagramID": "64dbb6696a8fab0013dba195",
+      "versionID": "68d8fd16526e2203edafc92c"
+    },
+    "64dbb6696a8fab0013dba194": {
+      "name": "ROOT",
+      "type": "TOPIC",
+      "zoom": 80,
+      "nodes": {
+        "start00000000000000000000": {
+          "type": "start",
+          "data": {
+            "name": "Start",
+            "color": "#56b365",
+            "steps": [],
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "type": "next",
+                  "target": "654f652e1b52b67850908433",
+                  "id": "6032afcf359e8c14c06c0319",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          -60.86,
+                          -704.69
+                        ]
+                      },
+                      {
+                        "point": [
+                          -19.62,
+                          -704.69
+                        ]
+                      },
+                      {
+                        "point": [
+                          -19.62,
+                          -852.74
+                        ]
+                      },
+                      {
+                        "point": [
+                          21.61,
+                          -852.74
+                        ],
+                        "allowedToTop": false
+                      }
+                    ]
+                  }
+                }
+              },
+              "dynamic": []
+            },
+            "label": "Start"
+          },
+          "nodeID": "start00000000000000000000",
+          "coords": [
+            -125.47306657576806,
+            -726.6861503347151
+          ]
+        },
+        "654f652e1b52b67850908433": {
+          "type": "api",
+          "data": {
+            "name": "",
+            "url": "https://c92ad5a5-441c-413e-a0f8-4a7911ce2c70-00-yhxn1e7iqbr9.sisko.replit.dev:8080/start",
+            "body": [],
+            "params": [],
+            "method": "GET",
+            "headers": [],
+            "content": "",
+            "mappings": [
+              {
+                "path": "{session_id}",
+                "var": "threadID"
+              }
+            ],
+            "bodyType": "formData",
+            "selectedAction": "Make a GET Request",
+            "selectedIntegration": "Custom API",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "type": "next",
+                  "target": "654f662a1b52b6785090843e",
+                  "id": "654f652e1b52b67850908434",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          353.97,
+                          -782.33
+                        ]
+                      },
+                      {
+                        "point": [
+                          387.1,
+                          -782.33
+                        ]
+                      },
+                      {
+                        "point": [
+                          387.1,
+                          -856.4
+                        ]
+                      },
+                      {
+                        "point": [
+                          420.22,
+                          -856.4
+                        ],
+                        "allowedToTop": false
+                      }
+                    ]
+                  }
+                },
+                "fail": {
+                  "type": "fail",
+                  "target": "654f69041b52b6785090846a",
+                  "id": "654f652e1b52b67850908435",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          353.97,
+                          -727.84
+                        ]
+                      },
+                      {
+                        "point": [
+                          378.49,
+                          -727.84
+                        ]
+                      },
+                      {
+                        "point": [
+                          378.49,
+                          -569.09
+                        ]
+                      },
+                      {
+                        "point": [
+                          354.49,
+                          -569.09
+                        ],
+                        "reversed": true,
+                        "allowedToTop": false
+                      }
+                    ]
+                  }
+                }
+              },
+              "dynamic": []
+            }
+          },
+          "nodeID": "654f652e1b52b67850908433"
+        },
+        "654f652e1b52b67850908436": {
+          "type": "block",
+          "data": {
+            "name": "Create Thread",
+            "steps": [
+              "654f652e1b52b67850908433"
+            ],
+            "color": "#5b9fd7"
+          },
+          "nodeID": "654f652e1b52b67850908436",
+          "coords": [
+            187.78886353485115,
+            -931.558015058844
+          ]
+        },
+        "654f662a1b52b6785090843e": {
+          "type": "message",
+          "data": {
+            "messageID": "68d8fd16b64b1a00076ba4bc",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "654f662a1b52b6785090843f"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            },
+            "name": "Text"
+          },
+          "nodeID": "654f662a1b52b6785090843e"
+        },
+        "654f662a1b52b67850908440": {
+          "type": "block",
+          "data": {
+            "name": "Capture User Input",
+            "steps": [
+              "654f662a1b52b6785090843e",
+              "654f666e1b52b67850908447",
+              "654f66801b52b6785090844c"
+            ],
+            "color": ""
+          },
+          "nodeID": "654f662a1b52b67850908440",
+          "coords": [
+            586.4064780532453,
+            -935.2159541764237
+          ]
+        },
+        "654f666e1b52b67850908447": {
+          "type": "message",
+          "data": {
+            "messageID": "68d8fd16b64b1a00076ba4c1",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "654f666e1b52b67850908448"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            },
+            "name": "Text"
+          },
+          "nodeID": "654f666e1b52b67850908447"
+        },
+        "654f66801b52b6785090844c": {
+          "type": "captureV2",
+          "data": {
+            "name": "Capture",
+            "intentScope": "GLOBAL",
+            "capture": {
+              "type": "query",
+              "variable": "last_utterance"
+            },
+            "noReply": null,
+            "noMatch": null,
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "type": "next",
+                  "target": "654f668e1b52b67850908452",
+                  "id": "654f66801b52b6785090844d",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          752.41,
+                          -691.22
+                        ]
+                      },
+                      {
+                        "point": [
+                          778.91,
+                          -691.22
+                        ]
+                      },
+                      {
+                        "point": [
+                          778.91,
+                          -867.56
+                        ]
+                      },
+                      {
+                        "point": [
+                          805.4,
+                          -867.56
+                        ],
+                        "allowedToTop": false
+                      }
+                    ]
+                  }
+                },
+                "else": {
+                  "type": "else",
+                  "target": null,
+                  "id": "654f66801b52b6785090844e"
+                }
+              },
+              "dynamic": []
+            }
+          },
+          "nodeID": "654f66801b52b6785090844c",
+          "coords": [
+            0,
+            0
+          ]
+        },
+        "654f668e1b52b67850908452": {
+          "type": "api",
+          "data": {
+            "name": "",
+            "url": "https://c92ad5a5-441c-413e-a0f8-4a7911ce2c70-00-yhxn1e7iqbr9.sisko.replit.dev:8080/chat",
+            "body": [
+              {
+                "key": "",
+                "val": ""
+              }
+            ],
+            "params": [],
+            "method": "POST",
+            "headers": [
+              {
+                "key": "Content-Type",
+                "val": "application/json"
+              }
+            ],
+            "content": "{\n  \"message\": \"{last_utterance}\"\n}",
+            "mappings": [
+              {
+                "path": "bot_reply",
+                "var": "last_response"
+              }
+            ],
+            "bodyType": "rawInput",
+            "selectedAction": "Make a POST Request",
+            "selectedIntegration": "Custom API",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "type": "next",
+                  "target": "654f677f1b52b6785090845d",
+                  "id": "654f668e1b52b67850908453",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          1137.4,
+                          -780.31
+                        ]
+                      },
+                      {
+                        "point": [
+                          1167.28,
+                          -780.31
+                        ]
+                      },
+                      {
+                        "point": [
+                          1167.28,
+                          -522.34
+                        ]
+                      },
+                      {
+                        "point": [
+                          1143.28,
+                          -522.34
+                        ],
+                        "reversed": true,
+                        "allowedToTop": false
+                      }
+                    ]
+                  }
+                },
+                "fail": {
+                  "type": "fail",
+                  "target": "654f697f1b52b67850908475",
+                  "id": "654f668e1b52b67850908454",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          1137.4,
+                          -742.14
+                        ]
+                      },
+                      {
+                        "point": [
+                          1171.73,
+                          -742.14
+                        ]
+                      },
+                      {
+                        "point": [
+                          1171.73,
+                          -907.7
+                        ]
+                      },
+                      {
+                        "point": [
+                          1206.06,
+                          -907.7
+                        ],
+                        "allowedToTop": true
+                      }
+                    ]
+                  }
+                }
+              },
+              "dynamic": []
+            }
+          },
+          "nodeID": "654f668e1b52b67850908452",
+          "coords": [
+            0,
+            0
+          ]
+        },
+        "654f668e1b52b67850908455": {
+          "type": "block",
+          "data": {
+            "name": "Generate Response",
+            "steps": [
+              "654f668e1b52b67850908452"
+            ],
+            "color": "#5b9fd7"
+          },
+          "nodeID": "654f668e1b52b67850908455",
+          "coords": [
+            971.404773786534,
+            -946.560932698057
+          ]
+        },
+        "654f677f1b52b6785090845d": {
+          "type": "message",
+          "data": {
+            "messageID": "68d8fd16b64b1a00076ba4c4",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": "654f66801b52b6785090844c",
+                  "id": "654f677f1b52b6785090845e",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          811.28,
+                          -522.34
+                        ],
+                        "reversed": true
+                      },
+                      {
+                        "point": [
+                          781.84,
+                          -522.34
+                        ]
+                      },
+                      {
+                        "point": [
+                          781.84,
+                          -682.22
+                        ]
+                      },
+                      {
+                        "point": [
+                          752.41,
+                          -682.22
+                        ],
+                        "reversed": true,
+                        "allowedToTop": false
+                      }
+                    ]
+                  }
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            },
+            "name": "Text"
+          },
+          "nodeID": "654f677f1b52b6785090845d"
+        },
+        "654f677f1b52b6785090845f": {
+          "type": "block",
+          "data": {
+            "name": "Send Response",
+            "steps": [
+              "654f74b1212540e07f560c17",
+              "654f677f1b52b6785090845d"
+            ],
+            "color": "#56b365",
+            "triggers": []
+          },
+          "nodeID": "654f677f1b52b6785090845f",
+          "coords": [
+            977.2798613672251,
+            -661.8438511093013
+          ]
+        },
+        "654f69041b52b6785090846a": {
+          "type": "message",
+          "data": {
+            "messageID": "68d8fd16b64b1a00076ba4c7",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": "654f69e01b52b67850908486",
+                  "id": "654f69041b52b6785090846b",
+                  "data": {}
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            },
+            "name": "Text"
+          },
+          "nodeID": "654f69041b52b6785090846a"
+        },
+        "654f69041b52b6785090846c": {
+          "type": "block",
+          "data": {
+            "name": "API Request Failed",
+            "steps": [
+              "654f69041b52b6785090846a"
+            ],
+            "color": "#CB627B"
+          },
+          "nodeID": "654f69041b52b6785090846c",
+          "coords": [
+            188.30361928652914,
+            -647.9042670812945
+          ]
+        },
+        "654f697f1b52b67850908475": {
+          "type": "block",
+          "data": {
+            "name": "API Request Failed",
+            "color": "#CB627B",
+            "steps": [
+              "654f697f1b52b67850908477"
+            ]
+          },
+          "nodeID": "654f697f1b52b67850908475",
+          "coords": [
+            1371.064564821943,
+            -934.7001151692151
+          ]
+        },
+        "654f697f1b52b67850908477": {
+          "type": "message",
+          "data": {
+            "messageID": "68d8fd16b64b1a00076ba4ca",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": "654f69db1b52b67850908480",
+                  "id": "654f697f1b52b67850908478",
+                  "data": {}
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            },
+            "name": "Text"
+          },
+          "nodeID": "654f697f1b52b67850908477"
+        },
+        "654f69db1b52b6785090847f": {
+          "type": "exit",
+          "data": {
+            "name": "",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "654f69db1b52b6785090847f"
+        },
+        "654f69db1b52b67850908480": {
+          "type": "actions",
+          "data": {
+            "name": "",
+            "steps": [
+              "654f69db1b52b6785090847f"
+            ]
+          },
+          "nodeID": "654f69db1b52b67850908480",
+          "coords": [
+            0,
+            0
+          ]
+        },
+        "654f69e01b52b67850908485": {
+          "type": "exit",
+          "data": {
+            "name": "",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "654f69e01b52b67850908485"
+        },
+        "654f69e01b52b67850908486": {
+          "type": "actions",
+          "data": {
+            "name": "",
+            "steps": [
+              "654f69e01b52b67850908485"
+            ]
+          },
+          "nodeID": "654f69e01b52b67850908486",
+          "coords": [
+            0,
+            0
+          ]
+        },
+        "654f74b1212540e07f560c17": {
+          "type": "ai_set",
+          "data": {
+            "name": "AI Set",
+            "label": "Remove Citations",
+            "sets": [
+              {
+                "mode": "prompt",
+                "prompt": "You are an AI assistant response formatter and cleaner. You receive responses from an text generation API that contains some citations.\n\nYou need to identify and remove these citations and output the exact content with appealing formatting for the end user to read within a chat interface on our website.\n\nInputs will look like this:\n\nOur company mission at Smith's Solar is \"To provide affordable, reliable, and efficient solar energy systems that contribute to a cleaner and more sustainable environment\"【7†source】\n\nNote the \"【7†source】\". You need to remove these kinds of citations whever they appear, and otherwise output the exact content.\n\nClean and format this:\n\n{{[last_response].last_response}}\n\nOnly output the edited version. Do not say things like \"here is the cleaned response\". \n\nIf there are no citations then just output the exact same message as above but with improved formatting for the chat interface it will be read within.",
+                "variable": "last_response"
+              }
+            ],
+            "system": "",
+            "maxTokens": 976,
+            "model": "gpt-3.5-turbo",
+            "temperature": 0,
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "654f74b1212540e07f560c18"
+                }
+              },
+              "dynamic": []
+            }
+          },
+          "nodeID": "654f74b1212540e07f560c17"
+        },
+        "654ffbd23dd2035378bf29b6": {
+          "type": "markup_text",
+          "data": {
+            "scale": 1,
+            "rotate": 0,
+            "content": [
+              {
+                "textAlign": "center",
+                "children": [
+                  {
+                    "text": "Citation Removal AI Step Above",
+                    "fontWeight": "700"
+                  }
+                ]
+              }
+            ],
+            "overrideWidth": 358.3065338469289,
+            "backgroundColor": {
+              "r": 197,
+              "g": 231,
+              "b": 246,
+              "a": 1
+            },
+            "name": "Block"
+          },
+          "nodeID": "654ffbd23dd2035378bf29b6",
+          "coords": [
+            792.4666309814687,
+            -453.0888098384808
+          ]
+        },
+        "654ffbe33dd2035378bf29b9": {
+          "type": "markup_text",
+          "data": {
+            "name": "Block",
+            "scale": 1,
+            "rotate": 0,
+            "content": [
+              {
+                "textAlign": "center",
+                "children": [
+                  {
+                    "text": "Assistants API Knowledge Base is returning source citations, couldn't find docs on easiest way to remove in the back end so used this as temp solution. Not ideal using extra tokens but can be removed when this is addressed in the OpenAI developer forums "
+                  }
+                ]
+              }
+            ],
+            "overrideWidth": 429.0747302750684,
+            "backgroundColor": {
+              "r": 197,
+              "g": 231,
+              "b": 246,
+              "a": 1
+            }
+          },
+          "nodeID": "654ffbe33dd2035378bf29b9",
+          "coords": [
+            755.5823911836427,
+            -389.9673967649194
+          ]
+        },
+        "654ffc843dd2035378bf29bb": {
+          "type": "markup_text",
+          "data": {
+            "name": "Block",
+            "scale": 1.34520623961631,
+            "rotate": 0,
+            "content": [
+              {
+                "textAlign": "center",
+                "children": [
+                  {
+                    "text": "Custom GPTs to Website Via Voiceflow Template by Liam Ottley",
+                    "fontWeight": "700"
+                  }
+                ]
+              }
+            ],
+            "overrideWidth": 421.99981059460487,
+            "backgroundColor": {
+              "r": 197,
+              "g": 231,
+              "b": 246,
+              "a": 1
+            }
+          },
+          "nodeID": "654ffc843dd2035378bf29bb",
+          "coords": [
+            507.4109016182502,
+            -1346.5066782026315
+          ]
+        },
+        "654ffcb13dd2035378bf29bd": {
+          "type": "markup_text",
+          "data": {
+            "name": "Block",
+            "scale": 1.0533998918696057,
+            "rotate": 0,
+            "content": [
+              {
+                "textAlign": "center",
+                "children": [
+                  {
+                    "text": "Want to learn how to sell custom GPT solutions to businesses? Join my AI Business Accelerator: ",
+                    "fontWeight": "400"
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://aaaaccelerator.com/",
+                    "children": [
+                      {
+                        "text": "https://aaaaccelerator.com/",
+                        "color": {
+                          "r": 93,
+                          "g": 157,
+                          "b": 245,
+                          "a": 1
+                        },
+                        "underline": true
+                      }
+                    ]
+                  },
+                  {
+                    "text": ""
+                  }
+                ]
+              }
+            ],
+            "overrideWidth": 421.99981059460487,
+            "backgroundColor": {
+              "r": 197,
+              "g": 231,
+              "b": 246,
+              "a": 1
+            }
+          },
+          "nodeID": "654ffcb13dd2035378bf29bd",
+          "coords": [
+            508.42302399428974,
+            -1232.0266301699567
+          ]
+        },
+        "654ffd883dd2035378bf29c1": {
+          "type": "markup_text",
+          "data": {
+            "name": "Block",
+            "scale": 0.7930491291273056,
+            "rotate": 0,
+            "content": [
+              {
+                "textAlign": "center",
+                "children": [
+                  {
+                    "text": "Replace Your Replit URL Here"
+                  }
+                ]
+              },
+              {
+                "textAlign": "center",
+                "children": [
+                  {
+                    "text": "Keep \"/start\" at the end"
+                  }
+                ]
+              }
+            ],
+            "overrideWidth": 330.4724745044083,
+            "backgroundColor": {
+              "r": 197,
+              "g": 231,
+              "b": 246,
+              "a": 1
+            }
+          },
+          "nodeID": "654ffd883dd2035378bf29c1",
+          "coords": [
+            15.463487618582231,
+            -1015.1659079641502
+          ]
+        },
+        "654ffda83dd2035378bf29c3": {
+          "type": "markup_text",
+          "data": {
+            "name": "Block",
+            "scale": 0.7930491291273056,
+            "rotate": 0,
+            "content": [
+              {
+                "textAlign": "center",
+                "children": [
+                  {
+                    "text": "Replace Your Replit URL Here"
+                  }
+                ]
+              },
+              {
+                "textAlign": "center",
+                "children": [
+                  {
+                    "text": "Keep \"/chat\" at the end"
+                  }
+                ]
+              }
+            ],
+            "overrideWidth": 330.4724745044083,
+            "backgroundColor": {
+              "r": 197,
+              "g": 231,
+              "b": 246,
+              "a": 1
+            }
+          },
+          "nodeID": "654ffda83dd2035378bf29c3",
+          "coords": [
+            806.5165295270039,
+            -1018.6345543593864
+          ]
+        }
+      },
+      "offsetX": -167.42388909378008,
+      "offsetY": 774.6750808874411,
+      "modified": 1699702034,
+      "creatorID": 1801913,
+      "variables": [],
+      "menuItems": [
+        {
+          "type": "NODE",
+          "sourceID": "start00000000000000000000"
+        }
+      ],
+      "menuNodeIDs": [],
+      "intentStepIDs": [],
+      "_id": "68d8fd16526e2203edafc92f",
+      "diagramID": "64dbb6696a8fab0013dba194",
+      "versionID": "68d8fd16526e2203edafc92c"
+    }
+  },
+  "flows": [],
+  "entities": [],
+  "entityVariants": [],
+  "intents": [
+    {
+      "id": "VF.YES",
+      "name": "VF.YES",
+      "createdByID": 1801913,
+      "folderID": null,
+      "description": null,
+      "automaticReprompt": false,
+      "entityOrder": [],
+      "automaticRepromptSettings": null,
+      "createdAt": "2025-09-28T09:17:10.000Z",
+      "updatedAt": "2025-09-28T09:17:10.000Z",
+      "updatedByID": 1801913
+    },
+    {
+      "id": "VF.NO",
+      "name": "VF.NO",
+      "createdByID": 1801913,
+      "folderID": null,
+      "description": null,
+      "automaticReprompt": false,
+      "entityOrder": [],
+      "automaticRepromptSettings": null,
+      "createdAt": "2025-09-28T09:17:10.000Z",
+      "updatedAt": "2025-09-28T09:17:10.000Z",
+      "updatedByID": 1801913
+    },
+    {
+      "id": "None",
+      "name": "None",
+      "createdByID": 1801913,
+      "folderID": null,
+      "description": null,
+      "automaticReprompt": false,
+      "entityOrder": [],
+      "automaticRepromptSettings": null,
+      "createdAt": "2025-09-28T09:17:10.000Z",
+      "updatedAt": "2025-09-28T09:17:10.000Z",
+      "updatedByID": 1801913
+    }
+  ],
+  "utterances": [],
+  "requiredEntities": [],
+  "folders": [],
+  "responses": [
+    {
+      "id": "68d8fd16b64b1a00076ba4a1",
+      "name": "",
+      "createdByID": 1801913,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-09-28T09:17:10.000Z",
+      "updatedAt": "2025-09-28T09:17:10.000Z",
+      "updatedByID": 1801913
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4a4",
+      "name": "",
+      "createdByID": 1801913,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-09-28T09:17:10.000Z",
+      "updatedAt": "2025-09-28T09:17:10.000Z",
+      "updatedByID": 1801913
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4a7",
+      "name": "",
+      "createdByID": 1801913,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-09-28T09:17:10.000Z",
+      "updatedAt": "2025-09-28T09:17:10.000Z",
+      "updatedByID": 1801913
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4aa",
+      "name": "",
+      "createdByID": 1801913,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-09-28T09:17:10.000Z",
+      "updatedAt": "2025-09-28T09:17:10.000Z",
+      "updatedByID": 1801913
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4ad",
+      "name": "",
+      "createdByID": 1801913,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-09-28T09:17:10.000Z",
+      "updatedAt": "2025-09-28T09:17:10.000Z",
+      "updatedByID": 1801913
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4b0",
+      "name": "",
+      "createdByID": 1801913,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-09-28T09:17:10.000Z",
+      "updatedAt": "2025-09-28T09:17:10.000Z",
+      "updatedByID": 1801913
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4b3",
+      "name": "",
+      "createdByID": 1801913,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-09-28T09:17:10.000Z",
+      "updatedAt": "2025-09-28T09:17:10.000Z",
+      "updatedByID": 1801913
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4b6",
+      "name": "",
+      "createdByID": 1801913,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-09-28T09:17:10.000Z",
+      "updatedAt": "2025-09-28T09:17:10.000Z",
+      "updatedByID": 1801913
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4b9",
+      "name": "",
+      "createdByID": 1801913,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-09-28T09:17:10.000Z",
+      "updatedAt": "2025-09-28T09:17:10.000Z",
+      "updatedByID": 1801913
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4bc",
+      "name": "",
+      "createdByID": 1801913,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-09-28T09:17:10.000Z",
+      "updatedAt": "2025-09-28T09:17:10.000Z",
+      "updatedByID": 1801913
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4c1",
+      "name": "",
+      "createdByID": 1801913,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-09-28T09:17:10.000Z",
+      "updatedAt": "2025-09-28T09:17:10.000Z",
+      "updatedByID": 1801913
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4c4",
+      "name": "",
+      "createdByID": 1801913,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-09-28T09:17:10.000Z",
+      "updatedAt": "2025-09-28T09:17:10.000Z",
+      "updatedByID": 1801913
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4c7",
+      "name": "",
+      "createdByID": 1801913,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-09-28T09:17:10.000Z",
+      "updatedAt": "2025-09-28T09:17:10.000Z",
+      "updatedByID": 1801913
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4ca",
+      "name": "",
+      "createdByID": 1801913,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-09-28T09:17:10.000Z",
+      "updatedAt": "2025-09-28T09:17:10.000Z",
+      "updatedByID": 1801913
+    }
+  ],
+  "responseMessages": [
+    {
+      "id": "68d8fd16b64b1a00076ba4a3",
+      "discriminatorID": "68d8fd16b64b1a00076ba4a2",
+      "text": [
+        {
+          "text": [
+            "Second Option"
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-09-28T09:17:10.000Z"
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4a6",
+      "discriminatorID": "68d8fd16b64b1a00076ba4a5",
+      "text": [
+        {
+          "text": [
+            "How can I help you?"
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-09-28T09:17:10.000Z"
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4a9",
+      "discriminatorID": "68d8fd16b64b1a00076ba4a8",
+      "text": [
+        {
+          "text": [
+            "First Option"
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-09-28T09:17:10.000Z"
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4ac",
+      "discriminatorID": "68d8fd16b64b1a00076ba4ab",
+      "text": [
+        {
+          "text": [
+            "What is your name?"
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-09-28T09:17:10.000Z"
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4af",
+      "discriminatorID": "68d8fd16b64b1a00076ba4ae",
+      "text": [
+        {
+          "text": [
+            "Hello ",
+            {
+              "variableID": "name"
+            },
+            " !"
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-09-28T09:17:10.000Z"
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4b2",
+      "discriminatorID": "68d8fd16b64b1a00076ba4b1",
+      "text": [
+        {
+          "text": [
+            "Twitter is the best 🐦"
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-09-28T09:17:10.000Z"
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4b5",
+      "discriminatorID": "68d8fd16b64b1a00076ba4b4",
+      "text": [
+        {
+          "text": [
+            "Error"
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-09-28T09:17:10.000Z"
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4b8",
+      "discriminatorID": "68d8fd16b64b1a00076ba4b7",
+      "text": [
+        {
+          "text": [
+            "This flow captures a users question and sends it to the OpenAI API"
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-09-28T09:17:10.000Z"
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4bb",
+      "discriminatorID": "68d8fd16b64b1a00076ba4ba",
+      "text": [
+        {
+          "text": [
+            "",
+            {
+              "variableID": "response"
+            },
+            " "
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-09-28T09:17:10.000Z"
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4be",
+      "discriminatorID": "68d8fd16b64b1a00076ba4bd",
+      "text": [
+        {
+          "text": [
+            "Welcome to Electrical shop assistant chatbot"
+          ]
+        },
+        {
+          "text": [
+            {
+              "text": [
+                ""
+              ]
+            }
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-09-28T09:17:10.000Z"
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4bf",
+      "discriminatorID": "68d8fd16b64b1a00076ba4bd",
+      "text": [
+        {
+          "text": [
+            "What do you need help with today?"
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-09-28T09:17:10.000Z"
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4c3",
+      "discriminatorID": "68d8fd16b64b1a00076ba4c2",
+      "text": [
+        {
+          "text": [
+            "How can I help you today?"
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-09-28T09:17:10.000Z"
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4c6",
+      "discriminatorID": "68d8fd16b64b1a00076ba4c5",
+      "text": [
+        {
+          "text": [
+            "",
+            {
+              "variableID": "last_response"
+            },
+            " "
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-09-28T09:17:10.000Z"
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4c9",
+      "discriminatorID": "68d8fd16b64b1a00076ba4c8",
+      "text": [
+        {
+          "text": [
+            "Failed to create new thread!"
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-09-28T09:17:10.000Z"
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4cc",
+      "discriminatorID": "68d8fd16b64b1a00076ba4cb",
+      "text": [
+        {
+          "text": [
+            "Failed to create generate response!"
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-09-28T09:17:10.000Z"
+    },
+    {
+      "id": "68d8fe67b1c4c1f3c8579658",
+      "discriminatorID": "68d8fd16b64b1a00076ba4bd",
+      "text": [
+        {
+          "text": [
+            "Hello and welcome to the chatbot for the Electrical shop assistant. How can I assist you today?"
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-09-28T09:22:48.000Z"
+    }
+  ],
+  "responseDiscriminators": [
+    {
+      "id": "68d8fd16b64b1a00076ba4a2",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68d8fd16b64b1a00076ba4a1",
+      "variantOrder": [
+        "68d8fd16b64b1a00076ba4a3"
+      ],
+      "createdAt": "2025-09-28T09:17:10.000Z"
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4a5",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68d8fd16b64b1a00076ba4a4",
+      "variantOrder": [
+        "68d8fd16b64b1a00076ba4a6"
+      ],
+      "createdAt": "2025-09-28T09:17:10.000Z"
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4a8",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68d8fd16b64b1a00076ba4a7",
+      "variantOrder": [
+        "68d8fd16b64b1a00076ba4a9"
+      ],
+      "createdAt": "2025-09-28T09:17:10.000Z"
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4ab",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68d8fd16b64b1a00076ba4aa",
+      "variantOrder": [
+        "68d8fd16b64b1a00076ba4ac"
+      ],
+      "createdAt": "2025-09-28T09:17:10.000Z"
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4ae",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68d8fd16b64b1a00076ba4ad",
+      "variantOrder": [
+        "68d8fd16b64b1a00076ba4af"
+      ],
+      "createdAt": "2025-09-28T09:17:10.000Z"
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4b1",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68d8fd16b64b1a00076ba4b0",
+      "variantOrder": [
+        "68d8fd16b64b1a00076ba4b2"
+      ],
+      "createdAt": "2025-09-28T09:17:10.000Z"
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4b4",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68d8fd16b64b1a00076ba4b3",
+      "variantOrder": [
+        "68d8fd16b64b1a00076ba4b5"
+      ],
+      "createdAt": "2025-09-28T09:17:10.000Z"
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4b7",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68d8fd16b64b1a00076ba4b6",
+      "variantOrder": [
+        "68d8fd16b64b1a00076ba4b8"
+      ],
+      "createdAt": "2025-09-28T09:17:10.000Z"
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4ba",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68d8fd16b64b1a00076ba4b9",
+      "variantOrder": [
+        "68d8fd16b64b1a00076ba4bb"
+      ],
+      "createdAt": "2025-09-28T09:17:10.000Z"
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4bd",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68d8fd16b64b1a00076ba4bc",
+      "variantOrder": [
+        "68d8fd16b64b1a00076ba4be",
+        "68d8fd16b64b1a00076ba4bf",
+        "68d8fe67b1c4c1f3c8579658"
+      ],
+      "createdAt": "2025-09-28T09:17:10.000Z"
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4c2",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68d8fd16b64b1a00076ba4c1",
+      "variantOrder": [
+        "68d8fd16b64b1a00076ba4c3"
+      ],
+      "createdAt": "2025-09-28T09:17:10.000Z"
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4c5",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68d8fd16b64b1a00076ba4c4",
+      "variantOrder": [
+        "68d8fd16b64b1a00076ba4c6"
+      ],
+      "createdAt": "2025-09-28T09:17:10.000Z"
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4c8",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68d8fd16b64b1a00076ba4c7",
+      "variantOrder": [
+        "68d8fd16b64b1a00076ba4c9"
+      ],
+      "createdAt": "2025-09-28T09:17:10.000Z"
+    },
+    {
+      "id": "68d8fd16b64b1a00076ba4cb",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68d8fd16b64b1a00076ba4ca",
+      "variantOrder": [
+        "68d8fd16b64b1a00076ba4cc"
+      ],
+      "createdAt": "2025-09-28T09:17:10.000Z"
+    }
+  ],
+  "variables": [
+    {
+      "id": "sessions",
+      "name": "sessions",
+      "createdByID": 1801913,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "number",
+      "description": "The number of times a particular user has opened the app.",
+      "defaultValue": null,
+      "createdAt": "2025-09-28T09:17:10.000Z",
+      "updatedAt": "2025-09-28T09:17:10.000Z",
+      "updatedByID": 1801913
+    },
+    {
+      "id": "user_id",
+      "name": "user_id",
+      "createdByID": 1801913,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "text",
+      "description": "The user's unique ID.",
+      "defaultValue": null,
+      "createdAt": "2025-09-28T09:17:10.000Z",
+      "updatedAt": "2025-09-28T09:17:10.000Z",
+      "updatedByID": 1801913
+    },
+    {
+      "id": "timestamp",
+      "name": "timestamp",
+      "createdByID": 1801913,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "text",
+      "description": "UNIX timestamp (number of seconds since January 1st, 1970 at UTC).",
+      "defaultValue": null,
+      "createdAt": "2025-09-28T09:17:10.000Z",
+      "updatedAt": "2025-09-28T09:17:10.000Z",
+      "updatedByID": 1801913
+    },
+    {
+      "id": "platform",
+      "name": "platform",
+      "createdByID": 1801913,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "text",
+      "description": "The platform your agent is running on (e.g. \"voiceflow\").",
+      "defaultValue": null,
+      "createdAt": "2025-09-28T09:17:10.000Z",
+      "updatedAt": "2025-09-28T09:17:10.000Z",
+      "updatedByID": 1801913
+    },
+    {
+      "id": "locale",
+      "name": "locale",
+      "createdByID": 1801913,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "text",
+      "description": "The locale of the user (eg. en-US, en-CA, it-IT, fr-FR, ...).",
+      "defaultValue": null,
+      "createdAt": "2025-09-28T09:17:10.000Z",
+      "updatedAt": "2025-09-28T09:17:10.000Z",
+      "updatedByID": 1801913
+    },
+    {
+      "id": "threadID",
+      "name": "threadID",
+      "createdByID": 1801913,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": false,
+      "datatype": "any",
+      "description": null,
+      "defaultValue": null,
+      "createdAt": "2025-09-28T09:17:10.000Z",
+      "updatedAt": "2025-09-28T09:17:10.000Z",
+      "updatedByID": 1801913
+    },
+    {
+      "id": "intent_confidence",
+      "name": "intent_confidence",
+      "createdByID": 1801913,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "number",
+      "description": "The confidence interval (measured as a value from 0 to 100) for the most recently matched intent.",
+      "defaultValue": null,
+      "createdAt": "2025-09-28T09:17:10.000Z",
+      "updatedAt": "2025-09-28T09:17:10.000Z",
+      "updatedByID": 1801913
+    },
+    {
+      "id": "last_response",
+      "name": "last_response",
+      "createdByID": 1801913,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "text",
+      "description": "The agent's last response (text/speak) in a string.",
+      "defaultValue": null,
+      "createdAt": "2025-09-28T09:17:10.000Z",
+      "updatedAt": "2025-09-28T09:17:10.000Z",
+      "updatedByID": 1801913
+    },
+    {
+      "id": "last_event",
+      "name": "last_event",
+      "createdByID": 1801913,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "any",
+      "description": "The object containing the last event that the user client has triggered.",
+      "defaultValue": null,
+      "createdAt": "2025-09-28T09:17:10.000Z",
+      "updatedAt": "2025-09-28T09:17:10.000Z",
+      "updatedByID": 1801913
+    },
+    {
+      "id": "last_utterance",
+      "name": "last_utterance",
+      "createdByID": 1801913,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "text",
+      "description": "The user's last utterance in a text string.",
+      "defaultValue": null,
+      "createdAt": "2025-09-28T09:17:10.000Z",
+      "updatedAt": "2025-09-28T09:17:10.000Z",
+      "updatedByID": 1801913
+    },
+    {
+      "id": "vf_memory",
+      "name": "vf_memory",
+      "createdByID": 1801913,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "text",
+      "description": "Last 10 user inputs and agent responses in a string (e.g. \"agent: How can i help?\"\nuser: What's the weather today?).",
+      "defaultValue": null,
+      "createdAt": "2025-09-28T09:17:10.000Z",
+      "updatedAt": "2025-09-28T09:17:10.000Z",
+      "updatedByID": 1801913
+    }
+  ],
+  "workflows": [
+    {
+      "id": "68d8fd16b64b1a00076ba4a0",
+      "name": "Home",
+      "createdByID": 1801913,
+      "folderID": null,
+      "status": null,
+      "isStart": true,
+      "diagramID": "64dbb6696a8fab0013dba194",
+      "assigneeID": null,
+      "description": null,
+      "createdAt": "2025-09-28T09:17:10.000Z",
+      "updatedAt": "2025-09-28T11:29:47.000Z",
+      "updatedByID": 1801913
+    }
+  ],
+  "attachments": [],
+  "cardButtons": [],
+  "prompts": [],
+  "promptMessages": [],
+  "events": [],
+  "agents": [],
+  "agentAPITools": [],
+  "agentPathTools": [],
+  "agentFunctionTools": [],
+  "agentIntegrationTools": [],
+  "agentPathToolVariables": [],
+  "agentMcpIntegrationTools": [],
+  "apiTools": [],
+  "apiToolInputVariables": [],
+  "integrationTools": [],
+  "functions": [],
+  "functionPaths": [],
+  "functionVariables": [],
+  "mcpServers": [],
+  "mcpServerTools": [],
+  "mcpIntegrationTools": [],
+  "project": {
+    "type": "chat",
+    "name": "custom-gpts-to-website-template",
+    "image": "",
+    "teamID": "bKn5A0zan9",
+    "members": [],
+    "privacy": "private",
+    "platform": "webchat",
+    "_version": 1.2,
+    "linkType": "STRAIGHT",
+    "creatorID": 1801913,
+    "updatedBy": 1801913,
+    "apiPrivacy": "public",
+    "platformData": {
+      "invocationName": "template project general"
+    },
+    "customThemes": [],
+    "aiAssistSettings": {
+      "aiPlayground": true
+    },
+    "_id": "68d8fd16526e2203edafc92b",
+    "updatedAt": "2025-09-28T11:27:24.304Z",
+    "devVersion": "68d8fd16526e2203edafc92c",
+    "liveVersion": "68d8fd16526e2203edafc92d"
+  },
+  "_version": "1.2",
+  "secrets": [],
+  "variableStates": [],
+  "transcriptEvaluations": []
+}
