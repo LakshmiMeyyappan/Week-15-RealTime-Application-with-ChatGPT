@@ -95,19 +95,19 @@ def electric_shop_chat(user_input):
         awaiting_lead["waiting"] = True
         return "Sure! Could you please share your name and phone number so we can arrange the service?"
 
-    # 1️⃣ Lead flow (must have both name and phone)
+    # Lead flow (must have both name and phone)
     if awaiting_lead["waiting"]:
         lead_info = extract_lead_info(user_input)
 
         if lead_info["name"] and lead_info["phone"]:
             save_lead(lead_info["name"], lead_info["phone"])
             awaiting_lead["waiting"] = False
-            return f"✅ Thanks {lead_info['name']}! Your request has been saved. Our team will contact you at {lead_info['phone']}."
+            return f"Thanks {lead_info['name']}! Your request has been saved. Our team will contact you at {lead_info['phone']}."
         else:
-            return "⚠️ Could not detect your name or phone number. Please provide both your name and phone number."
+            return "Could not detect your name or phone number. Please provide both your name and phone number."
 
 
-    # 3️⃣ Specific product queries
+    # Specific product queries
     for product, price in products.items():
         if product.lower() in user_input_lower:
 
@@ -131,11 +131,11 @@ def electric_shop_chat(user_input):
             # Default: acknowledge availability
             return f"Yes, we have {product} available."
 
-    # 4️⃣ List all products
+    # List all products
     if any(k in user_input_lower for k in ["list", "show", "available", "all products"]):
         return "We currently have: " + ", ".join(products.keys())
 
-    # 5️⃣ Fallback
+    # Fallback
     return "Sorry, we only handle listed products and services."
 
 
